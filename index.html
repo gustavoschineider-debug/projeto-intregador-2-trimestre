@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciência e Tecnologia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Portal de Robótica, Física e Tecnociência</h1>
+        <p>Aprenda sobre códigos, a percepção das cores e fenômenos ópticos</p>
+    </header>
+
+    <nav>
+        <a href="#programacao">Programação</a>
+        <a href="#fisica">Física</a>
+        <a href="#robotica">Robótica & Tecnociência</a>
+    </nav>
+
+    <main>
+        <section id="programacao">
+            <h2>Programação: Como funcionam HTML e CSS</h2>
+            <p>O <strong>HTML</strong> (HyperText Markup Language) constrói a estrutura básica da página. Ele funciona através de tags para definir elementos como títulos, parágrafos, botões e imagens.</p>
+            <p>O <strong>CSS</strong> (Cascading Style Sheets) aplica o design visual a essa estrutura. Ele controla aspectos como cores, fontes, alinhamentos, espaçamentos e layouts responsivos.</p>
+        </section>
+
+        <section id="fisica">
+            <h2>Física: Como os Olhos Enxergam as Cores</h2>
+            <p>A retina possui células fotorreceptoras chamadas <strong>cones</strong> e <strong>bastonetes</strong>. Enquanto os bastonetes captam a intensidade de luz e o brilho, os cones filtram as cores primárias de luz:</p>
+            <ul>
+                <li><strong>Cones L:</strong> Sensíveis a frequências de luz vermelha.</li>
+                <li><strong>Cones M:</strong> Sensíveis a frequências de luz verde.</li>
+                <li><strong>Cones S:</strong> Sensíveis a frequências de luz azul.</li>
+            </ul>
+            <p>O cérebro interpreta os sinais elétricos dessas três combinações para criar toda a paleta de cores visível.</p>
+        </section>
+
+        <section id="robotica">
+            <h2>Robótica e Tecnociência: Roda de Newton Interativa</h2>
+            <p>A Roda de Newton é um experimento óptico que demonstra a decomposição e a reconstituição da luz branca. Quando a roda gira em alta velocidade, o olho humano funde todas as cores do espectro visível devido à <strong>persistência retiniana</strong>, fazendo o disco parecer branco.</p>
+
+            <div class="color-wheel-container">
+                <div class="wheel" id="wheel"></div>
+                <button onclick="spinWheel()">Girar Roda de Newton</button>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        let rotation = 0;
+        function spinWheel() {
+            const wheel = document.getElementById('wheel');
+            rotation += 1800 + Math.floor(Math.random() * 360);
+            wheel.style.transform = `rotate(${rotation}deg)`;
+        }
+    </script>
+
+</body>
+</html>
